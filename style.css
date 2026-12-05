@@ -252,14 +252,9 @@ nav a.active {
     padding-bottom: 5px;
 }
 
-.event-card p{
+h1 + p{
 	text-align: center;
 }
-
-h1 + p {
-	text-align: center;
-}
-
 
 
 /* Mobile phones only */
@@ -290,4 +285,8 @@ h1 + p {
 		max-width: 100%;
 		height: auto;
 	}
+}
+
+.event-card p {
+	text-align: center;
 }
