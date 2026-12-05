@@ -256,6 +256,10 @@ h1 + p{
 	text-align: center;
 }
 
+/* Center headings on the homepage */
+.home-page h2 {
+	text-align: center;
+}
 
 /* Mobile phones only */
 @media screen and (max-width: 600px) {
